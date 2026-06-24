@@ -1,0 +1,68 @@
+Uri: https://conjuntos.base44.app/
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\index.htm
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/admin/panel
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\admin\panel.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/admin/productos
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\admin\productos.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/api/apps/manifests/6a26ef0a707f419f1a8a8f77/manifest.json
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\api\apps\manifests\6a26ef0a707f419f1a8a8f77\manifest.json
+Content Type: application/json
+
+Uri: https://conjuntos.base44.app/assets/index-D4n0dGyX.js
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\assets\index-D4n0dGyX.js
+Content Type: application/javascript
+
+Uri: https://conjuntos.base44.app/assets/index-DMKBUS98.css
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\assets\index-DMKBUS98.css
+Content Type: text/css
+
+Uri: https://conjuntos.base44.app/carrito
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\carrito.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/checkout
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\checkout.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/contacto
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\contacto.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/fabricaciones
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\fabricaciones.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/forgot-password
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\forgot-password.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/login
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\login.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/nosotros
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\nosotros.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/productos
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\productos.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/register
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\register.html
+Content Type: text/html
+
+Uri: https://conjuntos.base44.app/reset-password
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\reset-password.html
+Content Type: text/html
+
+Uri: https://media.base44.com/images/public/user_6a00ab65049645894e65402d/f9698f8ed_Capturadepantalla2026-06-07123439-modified.png
+File Name: C:\Downloaded Web Sites\conjuntos.base44.app\images\public\user_6a00ab65049645894e65402d\f9698f8ed_Capturadepantalla2026-06-07123439-modified.png
+Content Type: image/png
+

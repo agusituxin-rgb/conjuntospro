@@ -1,0 +1,13 @@
+{
+  "name": "conjuntos-cl-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor local para la copia estatica de Conjuntos.cl",
+  "scripts": {
+    "start": "node server-local.js",
+    "dev": "node server-local.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
